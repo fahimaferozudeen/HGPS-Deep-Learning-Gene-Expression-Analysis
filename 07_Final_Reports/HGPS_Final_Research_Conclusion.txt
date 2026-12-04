@@ -1,0 +1,32 @@
+
+FINAL RESEARCH CONCLUSION
+
+This study investigated gene expression differences between
+Hutchinson-Gilford Progeria Syndrome (HGPS) and wild-type
+fibroblast cell lines using differential gene expression
+analysis, deep learning and explainable AI.
+
+A total of 4,870 significant differentially expressed genes
+were identified, including 2,710 upregulated and 2,160
+downregulated genes.
+
+The deep learning model achieved 83.33% test accuracy.
+SHAP analysis identified important genes associated with
+the model predictions.
+
+Functional enrichment analysis highlighted biological
+annotations related to cytoskeletal organization, cell
+adhesion, extracellular matrix and ion-channel activity.
+Five significant KEGG pathways were also identified.
+
+The overlap between SHAP genes and GO-enriched genes
+provides internal consistency between model interpretation
+and functional analysis.
+
+However, these findings are exploratory and require
+independent dataset validation and experimental studies
+before establishing biological causality.
+
+Overall, this study demonstrates the potential of combining
+deep learning and explainable AI for identifying candidate
+molecular patterns associated with HGPS.

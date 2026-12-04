@@ -1,0 +1,328 @@
+GO_Category,GO_ID,Description,Adjusted_P_Value,GO_Gene_Count,SHAP_Overlap_Count,Overlapping_SHAP_Genes
+CC,GO:0005911,cell-cell junction,0.0017519748288603,150,9,"BLOC1S6, CELSR2, FGF13, LDB3, NCK1, NEXN, SCN1A, SRC, VCL"
+BP,GO:0090066,regulation of anatomical structure size,0.0044322552264345,117,9,"ADD2, ADRA2A, F2R, FGF13, GPRC5B, MYL9, NCK1, OXSR1, SRC"
+BP,GO:0003013,circulatory system process,2.69014633855181e-05,156,8,"ADRA2A, F2R, FGF13, KCNK3, MYL9, SCN1A, SLC24A3, SRC"
+MF,GO:0003779,actin binding,2.79726945801135e-07,134,7,"ADD2, BLOC1S6, CALD1, FMNL1, LDB3, NEXN, VCL"
+CC,GO:0043292,contractile muscle fiber,1.30119867484016e-06,88,7,"CALD1, CSRP1, LDB3, MYL9, NEXN, SCN1A, VCL"
+CC,GO:0030016,myofibril,1.30119867484016e-06,85,7,"CALD1, CSRP1, LDB3, MYL9, NEXN, SCN1A, VCL"
+CC,GO:0031012,extracellular matrix,1.81664746700558e-05,156,7,"COL11A1, EDIL3, HAPLN3, IGFBP7, MMP27, SPON1, THBS4"
+CC,GO:0030312,external encapsulating structure,1.89351583365451e-05,156,7,"COL11A1, EDIL3, HAPLN3, IGFBP7, MMP27, SPON1, THBS4"
+BP,GO:0008015,blood circulation,0.0001029497677145,132,7,"ADRA2A, F2R, FGF13, KCNK3, MYL9, SCN1A, SRC"
+BP,GO:0050900,leukocyte migration,0.0006964986416908,93,7,"ADD2, GPR183, OXSR1, PDGFD, S1PR1, SRC, THBS4"
+BP,GO:0040017,positive regulation of locomotion,0.0007124757672678,163,7,"ADRA2A, F2R, OXSR1, PDGFD, S1PR1, SRC, THBS4"
+BP,GO:2000147,positive regulation of cell motility,0.0011709166633959,158,7,"ADRA2A, F2R, OXSR1, PDGFD, S1PR1, SRC, THBS4"
+BP,GO:0030335,positive regulation of cell migration,0.0012998395102816,154,7,"ADRA2A, F2R, OXSR1, PDGFD, S1PR1, SRC, THBS4"
+BP,GO:0007015,actin filament organization,0.0056530007275764,129,7,"ADD2, BLOC1S6, CALD1, MYL9, NCK1, S1PR1, SRC"
+BP,GO:0042060,wound healing,0.0302211632497913,98,7,"ADRA2A, CSRP1, DDR1, F2R, MYL9, SRC, VCL"
+BP,GO:0009611,response to wounding,0.0339239083824742,121,7,"ADRA2A, CSRP1, DDR1, F2R, MYL9, SRC, VCL"
+BP,GO:0048858,cell projection morphogenesis,0.0001436743573381,167,6,"BLOC1S6, BRSK2, CELSR2, FGF13, NEXN, SRC"
+BP,GO:0120039,plasma membrane bounded cell projection morphogenesis,0.0001609185011358,165,6,"BLOC1S6, BRSK2, CELSR2, FGF13, NEXN, SRC"
+BP,GO:0003012,muscle system process,0.0001724600106001,134,6,"ADRA2A, CALD1, F2R, FGF13, MYL9, SCN1A"
+MF,GO:0045296,cadherin binding,0.0024374500023872,105,6,"CALD1, CDH23, CEMIP2, NCK1, SRC, VCL"
+BP,GO:0006936,muscle contraction,0.0094861137803167,100,6,"ADRA2A, CALD1, F2R, FGF13, MYL9, SCN1A"
+BP,GO:0050878,regulation of body fluid levels,0.0374429769997117,78,6,"ADRA2A, CSRP1, F2R, MYL9, SRC, VCL"
+BP,GO:0044057,regulation of system process,8.03094349474425e-07,154,5,"ADRA2A, F2R, FGF13, MYL9, SRC"
+CC,GO:0030017,sarcomere,1.30119867484016e-06,78,5,"CSRP1, LDB3, MYL9, NEXN, SCN1A"
+CC,GO:0030055,cell-substrate junction,9.4621780547331e-06,144,5,"BLOC1S6, CSRP1, NEXN, SRC, VCL"
+CC,GO:0005925,focal adhesion,1.57567178073342e-05,140,5,"BLOC1S6, CSRP1, NEXN, SRC, VCL"
+CC,GO:0031674,I band,1.81664746700558e-05,56,5,"CSRP1, LDB3, MYL9, NEXN, SCN1A"
+CC,GO:0030018,Z disc,2.4976804191301e-05,51,5,"CSRP1, LDB3, MYL9, NEXN, SCN1A"
+BP,GO:0048812,neuron projection morphogenesis,0.0003203865500249,159,5,"BLOC1S6, BRSK2, CELSR2, FGF13, NEXN"
+BP,GO:0061061,muscle structure development,0.0007222741887585,159,5,"CSRP1, LDB3, MYL9, NR1D2, S1PR1"
+BP,GO:0048667,cell morphogenesis involved in neuron differentiation,0.0008779903001265,139,5,"BLOC1S6, BRSK2, CELSR2, FGF13, NEXN"
+BP,GO:0048514,blood vessel morphogenesis,0.0063514394156545,152,5,"BLOC1S6, CEMIP2, IGFBP7, S1PR1, THBS4"
+BP,GO:0001525,angiogenesis,0.0074371826572313,138,5,"BLOC1S6, CEMIP2, IGFBP7, S1PR1, THBS4"
+MF,GO:0005201,extracellular matrix structural constituent,0.0130087928496706,56,5,"COL11A1, EDIL3, IGFBP7, SPON1, THBS4"
+BP,GO:0050920,regulation of chemotaxis,0.0173587731536948,56,5,"GPR183, OXSR1, PDGFD, S1PR1, THBS4"
+BP,GO:0032535,regulation of cellular component size,0.0188560584310707,85,5,"ADD2, FGF13, GPRC5B, NCK1, OXSR1"
+BP,GO:0043408,regulation of MAPK cascade,0.0191023487570092,150,5,"ADRA2A, F2R, GPR183, PDGFD, SRC"
+BP,GO:0003018,vascular process in circulatory system,0.0201406720526134,71,5,"ADRA2A, F2R, MYL9, SLC24A3, SRC"
+BP,GO:0006935,chemotaxis,0.0239330324100904,101,5,"GPR183, OXSR1, PDGFD, S1PR1, THBS4"
+BP,GO:0042330,taxis,0.0239330324100904,101,5,"GPR183, OXSR1, PDGFD, S1PR1, THBS4"
+BP,GO:0051017,actin filament bundle assembly,0.0302211632497913,54,5,"ADD2, CALD1, MYL9, S1PR1, SRC"
+BP,GO:0061572,actin filament bundle organization,0.0320598083707041,55,5,"ADD2, CALD1, MYL9, S1PR1, SRC"
+BP,GO:0050808,synapse organization,0.0001436743573381,167,4,"ABHD17B, ADD2, F2R, FGF13"
+MF,GO:0051015,actin filament binding,0.0001636027229634,73,4,"ADD2, BLOC1S6, FMNL1, NEXN"
+CC,GO:0032432,actin filament bundle,0.0003554989721371,39,4,"BLOC1S6, CALD1, LDB3, MYL9"
+BP,GO:0031589,cell-substrate adhesion,0.0006404324807208,108,4,"DDR1, EDIL3, SRC, VCL"
+BP,GO:0042391,regulation of membrane potential,0.0007601985235249,111,4,"FGF13, KCNK3, SCN1A, SRC"
+CC,GO:0001725,stress fiber,0.0010848257377714,35,4,"BLOC1S6, CALD1, LDB3, MYL9"
+CC,GO:0097517,contractile actin filament bundle,0.0010848257377714,35,4,"BLOC1S6, CALD1, LDB3, MYL9"
+CC,GO:0042641,actomyosin,0.0014992192037464,37,4,"BLOC1S6, CALD1, LDB3, MYL9"
+CC,GO:0005912,adherens junction,0.0015025219751692,69,4,"CELSR2, LDB3, NEXN, VCL"
+BP,GO:0007409,axonogenesis,0.0041075657304933,107,4,"BRSK2, CELSR2, FGF13, NEXN"
+BP,GO:0090257,regulation of muscle system process,0.0044780019396339,69,4,"ADRA2A, F2R, FGF13, MYL9"
+BP,GO:0045229,external encapsulating structure organization,0.0063282399674346,85,4,"COL11A1, DDR1, HAS3, MMP27"
+BP,GO:0061564,axon development,0.0068590473811382,117,4,"BRSK2, CELSR2, FGF13, NEXN"
+BP,GO:1903522,regulation of blood circulation,0.0074371826572313,70,4,"ADRA2A, F2R, FGF13, SRC"
+BP,GO:0071674,mononuclear cell migration,0.0075156761316593,55,4,"GPR183, OXSR1, PDGFD, S1PR1"
+BP,GO:0030198,extracellular matrix organization,0.0075156761316593,84,4,"COL11A1, DDR1, HAS3, MMP27"
+BP,GO:0043269,regulation of monoatomic ion transport,0.0075156761316593,92,4,"ADRA2A, F2R, FGF13, OXSR1"
+CC,GO:0098858,actin-based cell projection,0.0084593741685405,76,4,"CDH23, FGF13, SRC, VCL"
+BP,GO:0043062,extracellular structure organization,0.0087262201119674,84,4,"COL11A1, DDR1, HAS3, MMP27"
+BP,GO:0010959,regulation of metal ion transport,0.0094861137803167,81,4,"ADRA2A, F2R, FGF13, OXSR1"
+BP,GO:0006813,potassium ion transport,0.0116278652472801,55,4,"ADRA2A, KCNK3, OXSR1, SLC24A3"
+BP,GO:0030855,epithelial cell differentiation,0.0121705641370127,125,4,"CSTA, S1PR1, SRC, VCL"
+BP,GO:0048729,tissue morphogenesis,0.0165042209809999,106,4,"BRSK2, DDR1, S1PR1, VCL"
+MF,GO:0030546,signaling receptor activator activity,0.0166471256041649,112,4,"FGF13, IGFBP7, PDGFD, SRC"
+BP,GO:0005975,carbohydrate metabolic process,0.0205859009595951,127,4,"FUT8, HAS3, NCOA2, SRC"
+BP,GO:0006816,calcium ion transport,0.0239747656983774,95,4,"ADRA2A, CDH23, F2R, SLC24A3"
+MF,GO:0030545,signaling receptor regulator activity,0.0257665703210757,118,4,"FGF13, IGFBP7, PDGFD, SRC"
+CC,GO:0098797,plasma membrane protein complex,0.0310981177057056,145,4,"CASP10, CDH23, IL22RA1, SCN1A"
+BP,GO:0006937,regulation of muscle contraction,0.0320503635116932,47,4,"ADRA2A, F2R, FGF13, MYL9"
+BP,GO:0032970,regulation of actin filament-based process,0.0320598083707041,105,4,"ADD2, FGF13, NCK1, S1PR1"
+BP,GO:0070371,ERK1 and ERK2 cascade,0.0339239083824742,75,4,"F2R, GPR183, PDGFD, SRC"
+BP,GO:0060326,cell chemotaxis,0.0339239083824742,71,4,"GPR183, OXSR1, PDGFD, THBS4"
+BP,GO:0050921,positive regulation of chemotaxis,0.0342148685460123,41,4,"OXSR1, PDGFD, S1PR1, THBS4"
+CC,GO:0150034,distal axon,0.0369231723488182,75,4,"ADRA2A, BLOC1S6, BRSK2, FGF13"
+CC,GO:0043235,signaling receptor complex,0.0390143702179605,102,4,"ADRA2A, DDR1, GPRC5B, IL22RA1"
+BP,GO:0021700,developmental maturation,0.0443271089560438,64,4,"ANKS1A, BLOC1S6, HID1, S1PR1"
+CC,GO:0005938,cell cortex,9.4621780547331e-06,106,3,"FMNL1, MYL9, VCL"
+BP,GO:0002521,leukocyte differentiation,0.0003203865500249,141,3,"GPR183, NR3C1, SRC"
+BP,GO:0048589,developmental growth,0.0008779903001265,119,3,"BLOC1S6, FGF13, S1PR1"
+MF,GO:0005216,monoatomic ion channel activity,0.0008888623988631,103,3,"KCNK3, SCN1A, SLC24A3"
+MF,GO:0005261,monoatomic cation channel activity,0.0008888623988631,85,3,"KCNK3, SCN1A, SLC24A3"
+BP,GO:0002685,regulation of leukocyte migration,0.0014764958852676,62,3,"OXSR1, PDGFD, THBS4"
+CC,GO:0005604,basement membrane,0.0015025219751692,57,3,"EDIL3, IGFBP7, THBS4"
+MF,GO:0046873,metal ion transmembrane transporter activity,0.0021548287355416,108,3,"KCNK3, SCN1A, SLC24A3"
+BP,GO:0034762,regulation of transmembrane transport,0.002512451575378,99,3,"F2R, FGF13, OXSR1"
+BP,GO:0043270,positive regulation of monoatomic ion transport,0.002512451575378,49,3,"ADRA2A, F2R, FGF13"
+BP,GO:0016049,cell growth,0.0027287858429278,126,3,"FGF13, IGFBP7, ING5"
+MF,GO:0015267,channel activity,0.0040116239840654,110,3,"KCNK3, SCN1A, SLC24A3"
+MF,GO:0022803,passive transmembrane transporter activity,0.0040116239840654,110,3,"KCNK3, SCN1A, SLC24A3"
+BP,GO:0051046,regulation of secretion,0.0044780019396339,139,3,"ADRA2A, BRSK2, F2R"
+BP,GO:0001508,action potential,0.004800090031366,49,3,"FGF13, KCNK3, SCN1A"
+BP,GO:1903530,regulation of secretion by cell,0.0056530007275764,129,3,"ADRA2A, BRSK2, F2R"
+CC,GO:0042383,sarcolemma,0.0067073384357676,48,3,"FGF13, SCN1A, VCL"
+BP,GO:0060047,heart contraction,0.0071976644391104,65,3,"FGF13, SCN1A, SRC"
+BP,GO:1904062,regulation of monoatomic cation transmembrane transport,0.0071976644391104,68,3,"F2R, FGF13, OXSR1"
+CC,GO:0097060,synaptic membrane,0.0076442437189851,114,3,"ABHD17B, ADRA2A, F2R"
+CC,GO:0044297,cell body,0.0076442437189851,144,3,"ADRA2A, BLOC1S6, SCN1A"
+BP,GO:0034765,regulation of monoatomic ion transmembrane transport,0.008419560738518,70,3,"F2R, FGF13, OXSR1"
+BP,GO:0003015,heart process,0.0094861137803167,66,3,"FGF13, SCN1A, SRC"
+BP,GO:0008361,regulation of cell size,0.0098265690673485,48,3,"FGF13, GPRC5B, OXSR1"
+BP,GO:0071805,potassium ion transmembrane transport,0.0098265690673485,52,3,"KCNK3, OXSR1, SLC24A3"
+BP,GO:0001558,regulation of cell growth,0.0113419105477764,106,3,"FGF13, IGFBP7, ING5"
+CC,GO:0098984,neuron to neuron synapse,0.0115200916287902,116,3,"ABHD17B, ADD2, ADRA2A"
+BP,GO:0007160,cell-matrix adhesion,0.0116278652472801,72,3,"DDR1, SRC, VCL"
+BP,GO:0060537,muscle tissue development,0.0116278652472801,83,3,"CSRP1, NR1D2, S1PR1"
+BP,GO:0010810,regulation of cell-substrate adhesion,0.0122758415685016,65,3,"EDIL3, SRC, VCL"
+BP,GO:0030595,leukocyte chemotaxis,0.0129915328972488,55,3,"GPR183, OXSR1, THBS4"
+MF,GO:0008307,structural constituent of muscle,0.0166471256041649,18,3,"CSRP1, MYL9, NEXN"
+MF,GO:0008324,monoatomic cation transmembrane transporter activity,0.0174113281983211,150,3,"KCNK3, SCN1A, SLC24A3"
+BP,GO:0002573,myeloid leukocyte differentiation,0.0191023487570092,57,3,"GPR183, NR3C1, SRC"
+BP,GO:0002687,positive regulation of leukocyte migration,0.0203584998780107,42,3,"OXSR1, PDGFD, THBS4"
+BP,GO:0034109,homotypic cell-cell adhesion,0.0239747656983774,29,3,"CSRP1, MYL9, VCL"
+CC,GO:0014069,postsynaptic density,0.0241933905818229,102,3,"ABHD17B, ADD2, ADRA2A"
+MF,GO:0048018,receptor ligand activity,0.0257665703210757,108,3,"FGF13, IGFBP7, PDGFD"
+BP,GO:0002009,morphogenesis of an epithelium,0.0274815362665957,85,3,"BRSK2, DDR1, VCL"
+BP,GO:0023061,signal release,0.0295675551182179,102,3,"ADRA2A, BRSK2, F2R"
+BP,GO:0040008,regulation of growth,0.0339239083824742,130,3,"FGF13, IGFBP7, ING5"
+CC,GO:0032279,asymmetric synapse,0.0346219643440827,105,3,"ABHD17B, ADD2, ADRA2A"
+CC,GO:0099572,postsynaptic specialization,0.0370266142611737,108,3,"ABHD17B, ADD2, ADRA2A"
+BP,GO:0045785,positive regulation of cell adhesion,0.0382881938795788,108,3,"EDIL3, NCK1, SRC"
+BP,GO:0071559,response to transforming growth factor beta,0.0405082121370112,76,3,"NR3C1, PDGFD, SRC"
+BP,GO:0071560,cellular response to transforming growth factor beta stimulus,0.0438051548374299,74,3,"NR3C1, PDGFD, SRC"
+BP,GO:0043434,response to peptide hormone,0.0453364568456912,108,3,"NCK1, NCOA2, SRC"
+BP,GO:0071695,anatomical structure maturation,0.0453364568456912,45,3,"ANKS1A, HID1, S1PR1"
+MF,GO:0005200,structural constituent of cytoskeleton,4.0688253635052e-06,48,2,"ADD2, MYL9"
+MF,GO:0005244,voltage-gated monoatomic ion channel activity,0.000779069050785,51,2,"KCNK3, SCN1A"
+BP,GO:0034764,positive regulation of transmembrane transport,0.0008767763921228,52,2,"F2R, FGF13"
+MF,GO:0022832,voltage-gated channel activity,0.0008888623988631,51,2,"KCNK3, SCN1A"
+MF,GO:0022836,gated channel activity,0.0008888623988631,75,2,"KCNK3, SCN1A"
+MF,GO:0005516,calmodulin binding,0.0008888623988631,47,2,"CALD1, ESR1"
+BP,GO:0055001,muscle cell development,0.0014764958852676,53,2,"CSRP1, MYL9"
+BP,GO:1903131,mononuclear cell differentiation,0.0019839599870308,115,2,"GPR183, NR3C1"
+CC,GO:0031252,cell leading edge,0.0027489404308483,132,2,"BLOC1S6, SRC"
+BP,GO:0003073,regulation of systemic arterial blood pressure,0.0028426250697502,28,2,"F2R, KCNK3"
+BP,GO:0055002,striated muscle cell development,0.0041075657304933,45,2,"CSRP1, MYL9"
+CC,GO:0030139,endocytic vesicle,0.0042140594865869,102,2,"CD163, FMNL1"
+BP,GO:0021537,telencephalon development,0.0044322552264345,59,2,"BLOC1S6, FGF13"
+BP,GO:1904064,positive regulation of cation transmembrane transport,0.0044780019396339,35,2,"F2R, FGF13"
+CC,GO:0031594,neuromuscular junction,0.004977315521913,36,2,"BLOC1S6, F2R"
+BP,GO:0010817,regulation of hormone levels,0.0053564344123832,116,2,"ADRA2A, BRSK2"
+BP,GO:0008016,regulation of heart contraction,0.0055755172234651,59,2,"FGF13, SRC"
+BP,GO:0060560,developmental growth involved in morphogenesis,0.0058335622597587,60,2,"FGF13, S1PR1"
+BP,GO:0034767,positive regulation of monoatomic ion transmembrane transport,0.0075156761316593,35,2,"F2R, FGF13"
+BP,GO:0010975,regulation of neuron projection development,0.0075156761316593,113,2,"BRSK2, FGF13"
+BP,GO:0046883,regulation of hormone secretion,0.0075156761316593,64,2,"ADRA2A, BRSK2"
+CC,GO:0044309,neuron spine,0.0076442437189851,58,2,"ABHD17B, BLOC1S6"
+BP,GO:0030900,forebrain development,0.0081187906806394,74,2,"BLOC1S6, FGF13"
+BP,GO:0099177,regulation of trans-synaptic signaling,0.0082257685796089,123,2,"ADRA2A, F2R"
+BP,GO:0008217,regulation of blood pressure,0.0084810994579613,44,2,"F2R, KCNK3"
+BP,GO:0060322,head development,0.0087262201119674,140,2,"BLOC1S6, FGF13"
+BP,GO:0050804,modulation of chemical synaptic transmission,0.0091421583729223,122,2,"ADRA2A, F2R"
+BP,GO:0071675,regulation of mononuclear cell migration,0.0091421583729223,40,2,"OXSR1, PDGFD"
+BP,GO:0002688,regulation of leukocyte chemotaxis,0.0094861137803167,38,2,"OXSR1, THBS4"
+CC,GO:0043197,dendritic spine,0.0099738272113335,57,2,"ABHD17B, BLOC1S6"
+BP,GO:0051899,membrane depolarization,0.0116278652472801,33,2,"SCN1A, SRC"
+BP,GO:0030162,regulation of proteolysis,0.0122758415685016,45,2,"ADRA2A, CSTA"
+MF,GO:0015079,potassium ion transmembrane transporter activity,0.0130269666660405,41,2,"KCNK3, SLC24A3"
+BP,GO:0014706,striated muscle tissue development,0.0164023409790312,77,2,"NR1D2, S1PR1"
+BP,GO:0015980,energy derivation by oxidation of organic compounds,0.0226596896744203,109,2,"PDHB, SRC"
+BP,GO:0002690,positive regulation of leukocyte chemotaxis,0.0239747656983774,30,2,"OXSR1, THBS4"
+BP,GO:0003014,renal system process,0.0239747656983774,37,2,"F2R, OXSR1"
+CC,GO:0140139,solid phase of basement membrane,0.0241933905818229,38,2,"EDIL3, IGFBP7"
+BP,GO:0006091,generation of precursor metabolites and energy,0.0252396594956231,121,2,"PDHB, SRC"
+BP,GO:0007420,brain development,0.0256683608622754,130,2,"BLOC1S6, FGF13"
+BP,GO:0048813,dendrite morphogenesis,0.026285135056453,43,2,"BLOC1S6, CELSR2"
+BP,GO:0007423,sensory organ development,0.0274815362665957,92,2,"BLOC1S6, KCNK3"
+BP,GO:0001501,skeletal system development,0.0281298094240535,95,2,"COL11A1, HAPLN3"
+BP,GO:0009914,hormone transport,0.0281298094240535,70,2,"ADRA2A, BRSK2"
+BP,GO:0007507,heart development,0.0289564000919134,116,2,"LDB3, S1PR1"
+BP,GO:0046879,hormone secretion,0.0317996087267587,67,2,"ADRA2A, BRSK2"
+BP,GO:0050770,regulation of axonogenesis,0.0338413833577585,39,2,"BRSK2, FGF13"
+BP,GO:0042692,muscle cell differentiation,0.0338413833577585,99,2,"CSRP1, MYL9"
+BP,GO:0030048,actin filament-based movement,0.0339239083824742,42,2,"FGF13, SCN1A"
+BP,GO:0043588,skin development,0.0342148685460123,52,2,"BLOC1S6, CSTA"
+BP,GO:0045216,cell-cell junction organization,0.0352473909794547,54,2,"F2R, VCL"
+BP,GO:0070588,calcium ion transmembrane transport,0.0358076161950699,75,2,"F2R, SLC24A3"
+CC,GO:0045178,basal part of cell,0.0393579752468235,80,2,"ADRA2A, SLC26A1"
+BP,GO:0031349,positive regulation of defense response,0.0442524226886773,128,2,"LRCH4, SRC"
+BP,GO:0045333,cellular respiration,0.0453364568456912,87,2,"PDHB, SRC"
+BP,GO:0098771,inorganic ion homeostasis,0.047664965166945,96,2,"CDH23, SLC24A3"
+BP,GO:0051146,striated muscle cell differentiation,0.049052792485036,73,2,"CSRP1, MYL9"
+BP,GO:0048588,developmental cell growth,0.0001534080533044,69,1,FGF13
+MF,GO:0022843,voltage-gated monoatomic cation channel activity,0.0003105092735777,44,1,KCNK3
+BP,GO:0045596,negative regulation of cell differentiation,0.0007207690553498,156,1,FGF13
+MF,GO:0005249,voltage-gated potassium channel activity,0.0007990033137085,31,1,KCNK3
+BP,GO:0050886,endocrine process,0.0014764958852676,28,1,F2R
+MF,GO:0005267,potassium channel activity,0.0031517200849866,35,1,KCNK3
+BP,GO:0097205,renal filtration,0.0033013083550546,14,1,F2R
+BP,GO:0051044,positive regulation of membrane protein ectodomain proteolysis,0.0041254741931162,11,1,ADRA2A
+BP,GO:0097553,calcium ion transmembrane import into cytosol,0.0041618691604007,50,1,F2R
+BP,GO:0097061,dendritic spine organization,0.0054870274723812,34,1,ABHD17B
+BP,GO:0030098,lymphocyte differentiation,0.0067106838650452,93,1,GPR183
+BP,GO:0045862,positive regulation of proteolysis,0.0071976644391104,28,1,ADRA2A
+BP,GO:0006509,membrane protein ectodomain proteolysis,0.0075156761316593,21,1,ADRA2A
+BP,GO:0014823,response to activity,0.0081614640374863,28,1,BLOC1S6
+BP,GO:0106027,neuron projection organization,0.0082257685796089,37,1,ABHD17B
+BP,GO:0086010,membrane depolarization during action potential,0.0087262201119674,17,1,SCN1A
+CC,GO:0044304,main axon,0.0092195978103015,27,1,SCN1A
+BP,GO:0003094,glomerular filtration,0.0094861137803167,12,1,F2R
+BP,GO:0098801,regulation of renal system process,0.0094861137803167,12,1,F2R
+BP,GO:0051043,regulation of membrane protein ectodomain proteolysis,0.0105413596294331,14,1,ADRA2A
+BP,GO:0099173,postsynapse organization,0.0109368918487809,76,1,ABHD17B
+CC,GO:0030863,cortical cytoskeleton,0.0115200916287902,38,1,VCL
+BP,GO:0044060,regulation of endocrine process,0.0116278652472801,17,1,F2R
+CC,GO:0030666,endocytic vesicle membrane,0.016867678385567,61,1,CD163
+BP,GO:0003044,regulation of systemic arterial blood pressure mediated by a chemical signal,0.0175947236943004,17,1,F2R
+MF,GO:0030296,protein tyrosine kinase activator activity,0.0176525655333225,16,1,SRC
+CC,GO:0030864,cortical actin cytoskeleton,0.0180733508584516,29,1,VCL
+BP,GO:1904427,positive regulation of calcium ion transmembrane transport,0.0210259356660799,19,1,F2R
+BP,GO:0032835,glomerulus development,0.0239747656983774,23,1,PDGFD
+BP,GO:0001990,regulation of systemic arterial blood pressure by hormone,0.0275541837759298,15,1,F2R
+BP,GO:0048738,cardiac muscle tissue development,0.0295487561646581,55,1,S1PR1
+BP,GO:0033619,membrane protein proteolysis,0.0295487561646581,23,1,ADRA2A
+BP,GO:0048145,regulation of fibroblast proliferation,0.0295487561646581,24,1,PDGFD
+MF,GO:0015271,outward rectifier potassium channel activity,0.0302404595679953,9,1,KCNK3
+MF,GO:0048156,tau protein binding,0.0303855508082528,20,1,BRSK2
+CC,GO:1904090,peptidase inhibitor complex,0.0316533783417615,9,1,CSTA
+BP,GO:0061387,regulation of extent of cell growth,0.0320503635116932,31,1,FGF13
+BP,GO:0050767,regulation of neurogenesis,0.0328452576520366,82,1,FGF13
+CC,GO:0031253,cell projection membrane,0.0338680560013645,96,1,SRC
+BP,GO:2000401,regulation of lymphocyte migration,0.0339239083824742,20,1,OXSR1
+BP,GO:0050803,regulation of synapse structure or activity,0.034039982056998,86,1,ABHD17B
+BP,GO:0003081,regulation of systemic arterial blood pressure by renin-angiotensin,0.0342148685460123,12,1,F2R
+BP,GO:0010447,response to acidic pH,0.0342148685460123,12,1,KCNK3
+BP,GO:0048638,regulation of developmental growth,0.0342148685460123,68,1,FGF13
+BP,GO:0001991,regulation of systemic arterial blood pressure by circulatory renin-angiotensin,0.0342148685460123,10,1,F2R
+BP,GO:0008544,epidermis development,0.0375051672966642,62,1,CSTA
+MF,GO:0098631,cell adhesion mediator activity,0.0382699960252586,35,1,NEXN
+BP,GO:0044319,"wound healing, spreading of cells",0.0387990793981704,17,1,DDR1
+BP,GO:0090505,epiboly involved in wound healing,0.0387990793981704,17,1,DDR1
+BP,GO:0030308,negative regulation of cell growth,0.0396131517228526,49,1,FGF13
+BP,GO:0030217,T cell differentiation,0.0396131517228526,67,1,GPR183
+BP,GO:0051960,regulation of nervous system development,0.0396266689487532,94,1,FGF13
+BP,GO:0002011,morphogenesis of an epithelial sheet,0.0406151692723212,20,1,DDR1
+BP,GO:0046888,negative regulation of hormone secretion,0.0406151692723212,21,1,ADRA2A
+BP,GO:0010038,response to metal ion,0.0406637069158743,81,1,KCNK3
+BP,GO:0007411,axon guidance,0.0409380995806249,55,1,NEXN
+BP,GO:0050807,regulation of synapse organization,0.0414141362696058,84,1,ABHD17B
+BP,GO:0010977,negative regulation of neuron projection development,0.043971126152117,37,1,FGF13
+BP,GO:0006023,aminoglycan biosynthetic process,0.0446256681665262,15,1,HAS3
+BP,GO:0097485,neuron projection guidance,0.0453364568456912,55,1,NEXN
+BP,GO:1903706,regulation of hemopoiesis,0.0453364568456912,92,1,ING5
+BP,GO:0009268,response to pH,0.0464783354612947,16,1,KCNK3
+BP,GO:0048144,fibroblast proliferation,0.047831499802408,24,1,PDGFD
+BP,GO:0090504,epiboly,0.0479503375380058,17,1,DDR1
+BP,GO:0051639,actin filament network formation,0.0486098362844043,8,1,BLOC1S6
+BP,GO:0019226,transmission of nerve impulse,0.0486098362844043,18,1,S1PR1
+BP,GO:0019320,hexose catabolic process,0.0486098362844043,18,1,FUT8
+BP,GO:0071384,cellular response to corticosteroid stimulus,0.0486098362844043,18,1,NR3C1
+CC,GO:0030315,T-tubule,0.0494092890851279,21,1,SCN1A
+CC,GO:0033268,node of Ranvier,0.0497096636095336,9,1,SCN1A
+CC,GO:0043034,costamere,0.0497096636095336,9,1,VCL
+BP,GO:0098739,import across plasma membrane,0.0003203865500249,77,0,
+BP,GO:0098659,inorganic cation import across plasma membrane,0.0041075657304933,39,0,
+BP,GO:0099587,inorganic ion import across plasma membrane,0.0041075657304933,39,0,
+BP,GO:0042303,molting cycle,0.0053564344123832,22,0,
+BP,GO:0042633,hair cycle,0.0053564344123832,22,0,
+BP,GO:0003298,physiological muscle hypertrophy,0.0056530007275764,13,0,
+BP,GO:0003301,physiological cardiac muscle hypertrophy,0.0056530007275764,13,0,
+BP,GO:0061049,cell growth involved in cardiac muscle cell development,0.0056530007275764,13,0,
+BP,GO:0050650,chondroitin sulfate proteoglycan biosynthetic process,0.0075156761316593,14,0,
+BP,GO:0022404,molting cycle process,0.0075156761316593,18,0,
+BP,GO:0022405,hair cycle process,0.0075156761316593,18,0,
+BP,GO:0098703,calcium ion import across plasma membrane,0.0075156761316593,16,0,
+BP,GO:1902656,calcium ion import into cytosol,0.0075156761316593,16,0,
+CC,GO:0030027,lamellipodium,0.0075481660823163,71,0,
+CC,GO:0071565,nBAF complex,0.0076442437189851,10,0,
+BP,GO:0070509,calcium ion import,0.0091421583729223,25,0,
+BP,GO:0072010,glomerular epithelium development,0.0109589164850371,11,0,
+BP,GO:2001212,regulation of vasculogenesis,0.0109589164850371,11,0,
+BP,GO:0042476,odontogenesis,0.0116278652472801,26,0,
+BP,GO:0001942,hair follicle development,0.0116278652472801,17,0,
+BP,GO:1990138,neuron projection extension,0.0129915328972488,48,0,
+BP,GO:0050654,chondroitin sulfate proteoglycan metabolic process,0.0152992772880047,16,0,
+CC,GO:0035060,brahma complex,0.0169528525248092,9,0,
+CC,GO:0071564,npBAF complex,0.0169528525248092,9,0,
+CC,GO:0030136,clathrin-coated vesicle,0.0185525143291894,65,0,
+BP,GO:0048880,sensory system development,0.0239330324100904,70,0,
+BP,GO:0010720,positive regulation of cell development,0.0239747656983774,97,0,
+BP,GO:0006007,glucose catabolic process,0.0247387334733198,14,0,
+BP,GO:0060055,angiogenesis involved in wound healing,0.0256683608622754,12,0,
+BP,GO:0061052,negative regulation of cell growth involved in cardiac muscle cell development,0.0274815362665957,9,0,
+BP,GO:0061318,renal filtration cell differentiation,0.0274815362665957,9,0,
+BP,GO:0072112,podocyte differentiation,0.0274815362665957,9,0,
+BP,GO:0072311,glomerular epithelial cell differentiation,0.0274815362665957,9,0,
+MF,GO:0022834,ligand-gated channel activity,0.0276988636485412,43,0,
+MF,GO:0019902,phosphatase binding,0.0286892626842503,60,0,
+MF,GO:0004022,alcohol dehydrogenase (NAD+) activity,0.0286892626842503,12,0,
+MF,GO:0099094,ligand-gated monoatomic cation channel activity,0.0286892626842503,35,0,
+BP,GO:0180064,protein O-linked glycosylation via xylose,0.0289564000919134,21,0,
+BP,GO:0055006,cardiac cell development,0.0295487561646581,26,0,
+BP,GO:0009649,entrainment of circadian clock,0.0295675551182179,13,0,
+BP,GO:0061621,canonical glycolysis,0.0295675551182179,13,0,
+BP,GO:0060402,calcium ion transport into cytosol,0.0302211632497913,11,0,
+MF,GO:0015276,ligand-gated monoatomic ion channel activity,0.0302404595679953,42,0,
+BP,GO:2001214,positive regulation of vasculogenesis,0.0304537059278858,8,0,
+MF,GO:0005242,inward rectifier potassium channel activity,0.0326117881574896,11,0,
+MF,GO:0017166,vinculin binding,0.0326117881574896,8,0,
+BP,GO:0043500,muscle adaptation,0.0339239083824742,34,0,
+BP,GO:0046928,regulation of neurotransmitter secretion,0.0339239083824742,27,0,
+BP,GO:0043542,endothelial cell migration,0.0339239083824742,73,0,
+BP,GO:0045445,myoblast differentiation,0.0342148685460123,33,0,
+BP,GO:0043153,entrainment of circadian clock by photoperiod,0.0342148685460123,12,0,
+BP,GO:0150063,visual system development,0.0342148685460123,68,0,
+BP,GO:0090279,regulation of calcium ion import,0.0342148685460123,15,0,
+BP,GO:0043116,negative regulation of vascular permeability,0.0342148685460123,10,0,
+BP,GO:0061050,regulation of cell growth involved in cardiac muscle cell development,0.0342148685460123,10,0,
+BP,GO:0051154,negative regulation of striated muscle cell differentiation,0.0369897267147047,16,0,
+CC,GO:0005882,intermediate filament,0.0390143702179605,29,0,
+BP,GO:0019228,neuronal action potential,0.0392841275628738,13,0,
+BP,GO:0061620,glycolytic process through glucose-6-phosphate,0.0392841275628738,13,0,
+BP,GO:0099563,modification of synaptic structure,0.0396266689487532,18,0,
+BP,GO:0035051,cardiocyte differentiation,0.0396266689487532,40,0,
+BP,GO:0050769,positive regulation of neurogenesis,0.0396266689487532,56,0,
+BP,GO:0051148,negative regulation of muscle cell differentiation,0.0406151692723212,23,0,
+BP,GO:0055013,cardiac muscle cell development,0.0406151692723212,23,0,
+BP,GO:0045104,intermediate filament cytoskeleton organization,0.0406151692723212,22,0,
+BP,GO:0003184,pulmonary valve morphogenesis,0.0412885250922575,11,0,
+BP,GO:2000191,regulation of fatty acid transport,0.0412885250922575,11,0,
+BP,GO:0061615,glycolytic process through fructose-6-phosphate,0.0414141362696058,14,0,
+BP,GO:1903421,regulation of synaptic vesicle recycling,0.0414141362696058,14,0,
+BP,GO:0001654,eye development,0.0420003503777212,67,0,
+BP,GO:0030166,proteoglycan biosynthetic process,0.0451477557929282,27,0,
+BP,GO:0045661,regulation of myoblast differentiation,0.047831499802408,24,0,
+BP,GO:0045103,intermediate filament-based process,0.0486540601363201,22,0,

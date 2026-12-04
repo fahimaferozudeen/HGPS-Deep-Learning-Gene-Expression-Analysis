@@ -1,0 +1,9 @@
+RESEARCH LIMITATIONS
+
+1. Small cohort: 26 cell lines (16 HGPS and 10 WT).
+2. Test set contains only 6 samples; accuracy estimates are uncertain.
+3. Repeated cross-validation is internal validation, not external validation.
+4. SHAP importance does not establish biological causation.
+5. GO and KEGG annotations do not prove specific disease mechanisms in fibroblasts.
+6. Independent dataset or experimental validation is required.
+7. Three libraries per cell line were aggregated; replicate status was not confirmed.

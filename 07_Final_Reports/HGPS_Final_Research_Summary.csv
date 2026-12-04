@@ -1,0 +1,10 @@
+Analysis,Result
+Total genes analysed,24748
+Significant DEGs,4870
+Upregulated DEGs,2710
+Downregulated DEGs,2160
+Deep Learning Test Accuracy,83.33%
+GO Biological Process,243
+GO Molecular Function,34
+GO Cellular Component,50
+KEGG Pathways,5

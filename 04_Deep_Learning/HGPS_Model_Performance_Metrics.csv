@@ -1,0 +1,9 @@
+Metric,Result
+Test Accuracy,83.33%
+Test Precision,100%
+Test Recall,75%
+Test F1 Score,85.71%
+CV Accuracy,95.5 ± 9.6%
+CV Precision,100 ± 0%
+CV Recall,92.33 ± 16.74%
+CV F1 Score,95.07 ± 10.90%
